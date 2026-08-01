@@ -1,0 +1,4 @@
+set_io 	clk_12mhz	35
+set_io  one_wire    19
+set_io  op_sel[0]   20
+set_io  op_sel[1]   21
