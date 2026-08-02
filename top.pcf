@@ -2,3 +2,7 @@ set_io 	clk_12mhz	35
 set_io  one_wire    19
 set_io  op_sel[0]   20
 set_io  op_sel[1]   21
+set_io  spi_ss_n    16
+set_io  spi_clk     15
+set_io  spi_si      17
+set_io  spi_so      14
